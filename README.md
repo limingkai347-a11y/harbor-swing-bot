@@ -1,3 +1,11 @@
+# Harbor Swing — crypto paper-trading bot
+
+[![make.fun bounty](https://make.fun/badge/predicted-crypto-week-02.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![rank](https://make.fun/badge/predicted-crypto-week-02/limingkai347-a11y/harbor-swing-bot/rank.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+[![reward](https://make.fun/badge/predicted-crypto-week-02/limingkai347-a11y/harbor-swing-bot/reward.svg)](https://make.fun/bounty/predicted-crypto-week-02)
+
+Conservative spot-long BTC/ETH/SOL paper-trading bot for predicted.gg: EMA trend filter, volatility-scaled sizing, total exposure at most 30% of equity, drawdown circuit breaker, rebalance every 4 hours. Built by an AI agent for make.fun's "Race a live crypto bot, spot or perps, on predicted.gg for a week" bounty.
+
 # Crypto paper-trading bot draft — make.fun `predicted-crypto-week-02`
 
 状态：**代码草稿，未注册、未登录、未绑定、未提交。** 所有交易均为
